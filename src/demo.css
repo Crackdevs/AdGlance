@@ -1,0 +1,343 @@
+.lab h1 {
+  margin-top: 14px;
+}
+.lab > .sub {
+  max-width: 715px;
+}
+.lab-tools,
+.bench-data,
+.vm-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: 30px;
+  background: #f1f5ff;
+  padding: 28px 32px;
+  border-radius: 23px;
+}
+.sizes {
+  min-width: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.sizes legend {
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 0 0 10px;
+}
+.sizes div {
+  display: flex;
+  padding: 4px;
+  background: white;
+  border: 1px solid #d9e1ff;
+  border-radius: 14px;
+}
+.sizes button {
+  flex: 1;
+  padding: 9px 0;
+  color: #37477a;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 10px;
+}
+.sizes button[aria-pressed="true"] {
+  color: white;
+  background: #203361;
+}
+.lab-tools .btn {
+  align-self: end;
+  min-height: 51px;
+}
+.bench-hint,
+.vm-label,
+.faults span,
+.key,
+.key span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.bench-hint {
+  font-size: 0.9rem;
+  margin: 19px 0;
+  color: var(--muted);
+}
+.bench {
+  margin: 24px 0 0;
+}
+.bench > .between {
+  font-size: 0.88rem;
+}
+.test-section {
+  padding: 46px 0;
+  border-bottom: 1px solid var(--line);
+}
+.bench-head {
+  display: flex;
+  align-items: start;
+  gap: 18px;
+}
+.bench-head > span {
+  background: #e9efff;
+  border-radius: 50%;
+  font: 700 18px/46px Head;
+  color: var(--blue);
+  text-align: center;
+  width: 46px;
+  flex: none;
+}
+.bench-head h2 {
+  font-size: clamp(30px, 3vw, 40px);
+}
+.bench-head p {
+  margin: 12px 0 0;
+  max-width: 745px;
+}
+.discovery,
+.bench-data,
+.vm-box {
+  margin: 27px 0 16px;
+}
+.discovery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.discovery > div {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px;
+}
+.discovery svg {
+  color: var(--blue);
+  width: 26px;
+  height: 26px;
+}
+.discovery h3 {
+  margin: 14px 0 7px;
+}
+.discovery p,
+.bench-data p {
+  font-size: 0.91rem;
+}
+.bench-data,
+.vm-box {
+  grid-template-columns: 1.45fr 1fr;
+  gap: 6%;
+}
+.bench-data {
+  padding: 0;
+  background: none;
+}
+.queues {
+  display: grid;
+  gap: 17px;
+}
+.queues strong {
+  color: var(--blue);
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(25, 1fr);
+  gap: 3px;
+  margin: 6px 0;
+}
+.slots i {
+  height: 16px;
+  border-radius: 3px;
+  background: #e3e8f5;
+}
+.key {
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 0.77rem;
+  color: var(--muted);
+  font-weight: 650;
+}
+.key span:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #e3e8f5;
+}
+.slots .base,
+.key span:first-child:before {
+  background: #3155f4;
+}
+.slots .refill,
+.key span:nth-child(2):before {
+  background: #079979;
+}
+.bench-data aside {
+  background: #f1f5ff;
+  padding: 27px;
+  border-radius: 20px;
+}
+.bench-data aside strong,
+.vm-box strong {
+  display: block;
+  font: 680 clamp(35px, 4vw, 52px) / 1.12 Head;
+  letter-spacing: -0.05em;
+  margin-top: 10px;
+}
+.bench-data aside p {
+  margin: 10px 0 20px;
+}
+.bench-data aside b {
+  font-size: 0.91rem;
+}
+.vm-box {
+  background: #14254d;
+  color: white;
+  grid-template-columns: 1fr 1.35fr;
+}
+.vm-label,
+.vm-box svg {
+  color: #81efd0;
+}
+.vm-label {
+  font-weight: 680;
+  font-size: 0.88rem;
+}
+.vm-box p,
+.vm-box small {
+  color: #d6e1ff;
+}
+.vm-box p {
+  margin: 9px 0 4px;
+}
+.vm-box strong {
+  font-size: clamp(30px, 3.6vw, 45px);
+}
+.faults {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 19px;
+  font-size: 0.86rem;
+}
+.faults svg {
+  width: 17px;
+  height: 17px;
+}
+.bench details {
+  margin-top: 18px;
+  font-size: 0.9rem;
+}
+.bench summary {
+  color: var(--blue);
+  cursor: pointer;
+  font-weight: 700;
+}
+.bench details p {
+  margin: 12px 0;
+}
+.bench code {
+  display: block;
+  overflow-wrap: anywhere;
+  margin: 5px 0 12px;
+}
+.live-fiber {
+  margin-top: 36px;
+}
+.live-fiber p {
+  max-width: 760px;
+  margin: 14px 0;
+}
+.live-fiber .row {
+  margin-top: 17px;
+  gap: 24px;
+  font-size: 0.92rem;
+}
+@media (min-width: 811px) and (max-width: 1250px) {
+  .bar nav {
+    gap: 15px;
+  }
+  .bar nav a {
+    font-size: 0.8rem;
+  }
+}
+@media (min-width: 811px) and (max-width: 945px) {
+  .bar nav {
+    gap: 9px;
+  }
+  .bar nav a {
+    font-size: 0.73rem;
+  }
+  .bar .logo {
+    font-size: 1.15rem;
+  }
+  .bar .logo img {
+    width: 29px;
+  }
+  .bar .btn.small {
+    padding: 0 9px;
+  }
+}
+@media (max-width: 850px) {
+  .lab-tools {
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+  }
+  .lab-tools .btn {
+    grid-column: 1/-1;
+  }
+  .vm-box,
+  .bench-data {
+    grid-template-columns: 100%;
+    gap: 23px;
+  }
+  .discovery {
+    grid-template-columns: 1fr;
+  }
+  .discovery > div {
+    padding: 18px;
+  }
+  .discovery h3 {
+    margin: 0 0 8px;
+  }
+  .discovery svg {
+    float: right;
+  }
+}
+@media (max-width: 560px) {
+  .lab-tools,
+  .faults {
+    grid-template-columns: 100%;
+  }
+  .lab-tools,
+  .vm-box,
+  .bench-data aside {
+    padding: 20px;
+  }
+  .bench-head {
+    display: grid;
+    gap: 12px;
+  }
+  .bench-head > span {
+    width: 36px;
+    line-height: 36px;
+    font-size: 15px;
+  }
+  .slots {
+    gap: 2px;
+  }
+  .test-section {
+    padding: 34px 0;
+  }
+  .key {
+    gap: 10px;
+    font-size: 0.72rem;
+  }
+  .bench-data small {
+    font-size: 0.76rem;
+  }
+  .lab h1 {
+    font-size: 43px;
+  }
+  .live-fiber .row {
+    gap: 14px;
+  }
+}

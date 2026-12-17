@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.mp4 binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.woff2 binary
+contract/batch binary
+contract/receipt binary
+**/web/studio.js linguist-generated=true
+**/web/studio.css linguist-generated=true

@@ -1,0 +1,179 @@
+.rewards h1 {
+  margin: 19px 0 0;
+  font-size: clamp(42px, 5.2vw, 72px);
+}
+.rewards .sub {
+  max-width: 750px;
+}
+.reward-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: #eef3ff;
+  padding: 25px 30px;
+  border-radius: 20px;
+}
+.reward-action p,
+.reward-proof p {
+  max-width: 680px;
+  margin-top: 8px;
+  font-size: 0.91rem;
+}
+.rewards .row {
+  margin: 30px 0;
+  gap: 25px;
+  font-size: 0.91rem;
+}
+.reward-log {
+  margin: 38px 0;
+}
+.reward-log .between {
+  margin-bottom: 6px;
+}
+.reward-log .link {
+  font-size: 0.9rem;
+}
+.reward-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  padding: 26px 0 30px;
+}
+.reward-stats > div {
+  padding-left: 18px;
+  border-left: 2px solid #d9e2ff;
+}
+.reward-stats strong {
+  display: block;
+  font: 700 clamp(30px, 3vw, 42px) / 1.15 Head;
+  letter-spacing: -0.05em;
+  margin-top: 6px;
+}
+.reward-stats strong span {
+  font-size: 0.51em;
+  letter-spacing: -0.02em;
+}
+.reward-stats > div:first-child strong {
+  color: #087660;
+}
+.ledger {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.ledger-head,
+.ledger-row {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr 1fr 0.65fr;
+  align-items: center;
+  padding: 16px 25px;
+  gap: 12px;
+}
+.ledger-head {
+  font-size: 0.81rem;
+  background: #f3f6fc;
+  color: #44537a;
+  font-weight: 680;
+}
+.ledger-row {
+  border-top: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.ledger-row > div:not(:first-child),
+.ledger-row > b {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ledger-row svg {
+  color: #5a6c91;
+  width: 17px;
+}
+.ledger-row > b,
+.ledger-row > b svg {
+  color: #06745b;
+}
+.ledger-row > div:first-child small {
+  font: 13px monospace;
+  margin-top: 5px;
+}
+.ledger-row > div:not(:first-child) small {
+  display: none;
+}
+.reward-proof {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 30px;
+  padding: 26px 0;
+  border-block: 1px solid var(--line);
+}
+.reward-proof svg {
+  vertical-align: middle;
+  margin-right: 9px;
+  color: var(--blue);
+}
+@media (max-width: 850px) {
+  .reward-action {
+    display: grid;
+    gap: 20px;
+    justify-items: start;
+  }
+  .reward-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 12px;
+  }
+  .ledger-row,
+  .ledger-head {
+    font-size: 0.85rem;
+    padding: 14px;
+  }
+}
+@media (max-width: 680px) {
+  .rewards h1 em {
+    display: block;
+  }
+  .reward-action {
+    padding: 20px;
+  }
+  .reward-action .btn {
+    width: 100%;
+  }
+  .ledger-head {
+    display: none;
+  }
+  .ledger-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ledger-row > b {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .ledger-row > div:not(:first-child) {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .ledger-row > div:not(:first-child) small {
+    display: block;
+    width: 100%;
+  }
+  .reward-proof {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .ledger-row:first-of-type {
+    border: none;
+  }
+  .reward-stats > div {
+    padding-left: 9px;
+  }
+  .rewards .row {
+    gap: 15px;
+  }
+  .reward-stats small {
+    font-size: 0.72rem;
+  }
+}

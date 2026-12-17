@@ -1,0 +1,482 @@
+.try-line {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 21px;
+}
+.try-line .link {
+  font-size: 0.86rem;
+}
+.try-line small {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+  font-size: 0.81rem;
+}
+.try-line svg {
+  width: 15px;
+}
+.panel-layout {
+  display: grid;
+  grid-template-columns: 0.86fr 1.14fr;
+  gap: 7%;
+  align-items: start;
+}
+.panel-guide {
+  padding-top: 20px;
+}
+.panel-guide h1 {
+  margin-top: 20px;
+  line-height: 1.01;
+}
+.panel-guide h1 em {
+  display: block;
+  font-size: 1.1em;
+}
+.guide-row {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding-block: 18px;
+  border-top: 1px solid var(--line);
+}
+.guide-row svg {
+  width: 26px;
+  height: 26px;
+  color: var(--blue);
+  margin-top: 2px;
+}
+.guide-row:last-child svg {
+  color: #008575;
+}
+.guide-row small,
+.recruit small,
+.join-help small {
+  margin-top: 6px;
+}
+.panel-form {
+  display: grid;
+  gap: 22px;
+  box-shadow: 0 12px 36px #1e316909;
+}
+.panel-form .tick {
+  align-items: flex-start;
+}
+.panel-form .tick input {
+  flex: none;
+  margin: 3px 0 0;
+}
+.criteria {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+.panel-form .criteria {
+  grid-template-columns: 1fr 1fr;
+}
+.panel-form .criteria label:first-child {
+  grid-column: 1/-1;
+}
+.panel-form fieldset {
+  border: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+.panel-form legend {
+  font-size: 0.91rem;
+  font-weight: 675;
+  padding: 0;
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 12px;
+}
+.topics button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  border: 1px solid #cfd5e7;
+  padding: 7px 13px;
+  font-size: 0.83rem;
+  border-radius: 50px;
+  font-weight: 600;
+}
+.topics svg {
+  width: 16px;
+  height: 16px;
+}
+.topics button:hover {
+  border-color: var(--blue);
+}
+.dashboard {
+  grid-template-columns: minmax(0, 1fr) 33%;
+  gap: 6%;
+}
+.dashboard aside h3 {
+  margin-block: 12px;
+  font-size: 1.3rem;
+}
+.dashboard hr {
+  border: none;
+  border-top: 1px solid #d7def7;
+  margin-block: 19px;
+}
+.dashboard aside > small {
+  margin-top: 18px;
+}
+.record {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-top: 15px;
+  font-size: 0.84rem;
+}
+.record svg {
+  color: #008575;
+}
+.record small {
+  margin-left: auto;
+}
+.offer {
+  margin-top: 20px;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+}
+.offer h3 {
+  margin-block: 19px 6px;
+}
+.offer small {
+  margin-top: 8px;
+}
+.offer .btn {
+  display: flex;
+  margin-top: 20px;
+  width: max-content;
+}
+.recruit {
+  margin-block: 22px;
+}
+.recruit .options {
+  margin-block: 20px;
+  max-width: 520px;
+}
+.reach {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 22px;
+  background: var(--pale);
+  border-radius: 16px;
+  margin: 23px 0 14px;
+}
+.reach strong {
+  font: 650 2.65rem/1 Head;
+  color: var(--blue);
+}
+.reach small {
+  margin-top: 2px;
+}
+.join-help {
+  padding: 6px 0;
+  border: none;
+  font-size: 0.87rem;
+}
+.join-help summary {
+  color: var(--blue);
+}
+@media (max-width: 1050px) {
+  .criteria {
+    grid-template-columns: 1fr 1fr;
+  }
+  .panel-layout {
+    gap: 4%;
+  }
+  .panel-form {
+    padding: 22px;
+  }
+  .criteria select,
+  .criteria input {
+    padding: 11px 9px;
+  }
+}
+@media (max-width: 820px) {
+  .panel-layout {
+    grid-template-columns: 100%;
+    gap: 25px;
+  }
+  .panel-guide {
+    padding-top: 0;
+  }
+  .panel-guide h1 em {
+    display: inline;
+  }
+  .participant-panel {
+    max-width: 625px;
+  }
+  .panel-guide .sub {
+    margin-bottom: 16px;
+  }
+  .guide-row {
+    padding-block: 11px;
+  }
+}
+@media (max-width: 520px) {
+  .criteria,
+  .panel-form .criteria {
+    grid-template-columns: 100%;
+  }
+  .panel-form .criteria {
+    gap: 12px;
+  }
+  .recruit .options {
+    grid-template-columns: 1fr;
+  }
+  .topics button {
+    font-size: 0.81rem;
+  }
+  .try-line {
+    gap: 12px;
+  }
+  .try-line small {
+    padding-left: 11px;
+  }
+  .try-line .link,
+  .try-line small {
+    font-size: 0.76rem;
+  }
+  .reach {
+    padding: 14px;
+    gap: 12px;
+  }
+  .offer {
+    padding: 19px;
+  }
+  .panel-form label {
+    font-size: 0.86rem;
+  }
+  .offer .number svg {
+    width: 23px;
+    height: 23px;
+  }
+}
+.recruitment {
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+}
+.recruitment h3 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 1.38rem;
+}
+.recruitment h3 svg {
+  color: var(--blue);
+  width: 23px;
+  height: 23px;
+}
+.recruitment p {
+  margin-block: 10px 16px;
+  font-size: 0.92rem;
+  max-width: 800px;
+}
+.recruitment input {
+  max-width: 440px;
+}
+.source-line,
+.source-head {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) repeat(3, 12%) 180px;
+  gap: 12px;
+  align-items: center;
+  font-size: 0.89rem;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.source-head {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 15px;
+}
+.recruitment > small {
+  margin-top: 12px;
+}
+@media (max-width: 780px) {
+  .source-line,
+  .source-head {
+    grid-template-columns: minmax(70px, 1fr) repeat(3, 20%);
+    gap: 8px;
+    font-size: 0.76rem;
+  }
+  .source-line button {
+    grid-column: 1/-1;
+    justify-self: start;
+    font-size: 0.8rem;
+  }
+}
+.dispatch {
+  margin-top: 34px;
+  padding-block: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.pipeline,
+.ops-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  margin-block: 24px;
+}
+.pipeline > div {
+  border-left: 2px solid #e0e6ff;
+  padding-left: 18px;
+}
+.pipeline b,
+.ops-summary strong {
+  display: block;
+  font: 670 2.5rem/1.12 Head;
+  letter-spacing: -0.05em;
+}
+.pipeline small,
+.ops-summary small {
+  margin-top: 6px;
+  font-weight: 650;
+}
+.pipeline > div:last-child,
+.ops-summary > div:last-child {
+  color: #00765e;
+  border-color: #78d5be;
+}
+.progress-track {
+  height: 7px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ecf0ff;
+}
+.progress-track i {
+  display: block;
+  height: 100%;
+  background: var(--blue);
+  transition: width 0.25s;
+}
+.dispatch > p {
+  font-weight: 650;
+  font-size: 0.9rem;
+  margin: 18px 0 6px;
+  color: var(--ink);
+}
+.ops-summary {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ops-summary > div {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+}
+.ops-summary svg {
+  width: 24px;
+  height: 24px;
+  color: var(--blue);
+  margin-bottom: 14px;
+}
+.ops-summary + .note {
+  margin-bottom: 40px;
+}
+.autopilot .between {
+  color: var(--blue);
+}
+.inbox-notice {
+  background: #f2f5ff;
+  padding: 18px 22px;
+  border-radius: 17px;
+  margin-bottom: 28px;
+}
+.inbox-notice b {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.inbox-notice svg {
+  color: var(--blue);
+}
+.inbox-notice small {
+  margin-top: 6px;
+}
+.offer .row {
+  margin-top: 17px;
+}
+.offer .row .btn {
+  margin-top: 0;
+}
+.offer label {
+  margin-top: 15px;
+}
+@media (min-width: 811px) and (max-width: 1020px) {
+  .bar nav {
+    gap: 12px;
+  }
+  .bar nav a {
+    font-size: 0.78rem;
+  }
+  .bar .btn.small {
+    font-size: 0.78rem;
+    padding-inline: 12px;
+  }
+  .bar .logo {
+    font-size: 1.22rem;
+  }
+}
+@media (max-width: 720px) {
+  .pipeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 8px;
+  }
+  .pipeline > div {
+    padding-left: 9px;
+  }
+  .pipeline b,
+  .ops-summary strong {
+    font-size: 2rem;
+  }
+  .pipeline small,
+  .ops-summary small {
+    font-size: 0.73rem;
+  }
+  .ops-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .ops-summary > div {
+    padding: 15px;
+  }
+  .pitch .row .btn {
+    padding-inline: 13px;
+  }
+  .end .btn {
+    font-size: 0.85rem;
+    padding-inline: 16px;
+  }
+  .end {
+    gap: 13px;
+  }
+}
+@media (max-width: 390px) {
+  .bar .btn.small {
+    padding-inline: 9px;
+    font-size: 0.72rem;
+  }
+  .pitch .row .btn {
+    font-size: 0.79rem;
+  }
+  .bar .logo {
+    font-size: 1.07rem;
+  }
+  .bar .row {
+    gap: 8px;
+  }
+}

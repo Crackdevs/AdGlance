@@ -1,0 +1,113 @@
+[
+  {
+    "runtime": "CKB-VM",
+    "synthetic": true,
+    "transfers": 0,
+    "records": 25,
+    "accepted": true,
+    "cycles": 24715,
+    "bytes": 2200,
+    "commitment": "a7b7341b1c2b186da9cd80908009291bc2fe30baa373b41d5e3c8620e32e6ecf",
+    "binary": "9cfe054d2b33e9ddcac99cacbc8bc67aa6091d4000a4a4f2afe70a1ba7fc5847",
+    "rejected": [
+      {
+        "name": "Duplicate payment hash",
+        "code": 19
+      },
+      {
+        "name": "Credit missing",
+        "code": 18
+      },
+      {
+        "name": "Debit on a decline",
+        "code": 18
+      },
+      {
+        "name": "Changed commitment",
+        "code": 13
+      },
+      {
+        "name": "Partial record",
+        "code": 10
+      },
+      {
+        "name": "Out of order",
+        "code": 19
+      }
+    ]
+  },
+  {
+    "runtime": "CKB-VM",
+    "synthetic": true,
+    "transfers": 0,
+    "records": 100,
+    "accepted": true,
+    "cycles": 88825,
+    "bytes": 8800,
+    "commitment": "ee89040ab44111ee667e9768915cea9c9c6853757e9d967e1add5825a33f99a7",
+    "binary": "9cfe054d2b33e9ddcac99cacbc8bc67aa6091d4000a4a4f2afe70a1ba7fc5847",
+    "rejected": [
+      {
+        "name": "Duplicate payment hash",
+        "code": 19
+      },
+      {
+        "name": "Credit missing",
+        "code": 18
+      },
+      {
+        "name": "Debit on a decline",
+        "code": 18
+      },
+      {
+        "name": "Changed commitment",
+        "code": 13
+      },
+      {
+        "name": "Partial record",
+        "code": 10
+      },
+      {
+        "name": "Out of order",
+        "code": 19
+      }
+    ]
+  },
+  {
+    "runtime": "CKB-VM",
+    "synthetic": true,
+    "transfers": 0,
+    "records": 500,
+    "accepted": true,
+    "cycles": 433425,
+    "bytes": 44000,
+    "commitment": "6128cc7b379719613f10714bdbf87ceebe7c5f52177ac7773b5fac5011570ddb",
+    "binary": "9cfe054d2b33e9ddcac99cacbc8bc67aa6091d4000a4a4f2afe70a1ba7fc5847",
+    "rejected": [
+      {
+        "name": "Duplicate payment hash",
+        "code": 19
+      },
+      {
+        "name": "Credit missing",
+        "code": 18
+      },
+      {
+        "name": "Debit on a decline",
+        "code": 18
+      },
+      {
+        "name": "Changed commitment",
+        "code": 13
+      },
+      {
+        "name": "Partial record",
+        "code": 10
+      },
+      {
+        "name": "Out of order",
+        "code": 19
+      }
+    ]
+  }
+]

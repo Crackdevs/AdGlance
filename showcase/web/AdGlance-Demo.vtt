@@ -1,0 +1,222 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.030
+I'm going to change one thing
+about this headphone ad.
+
+2
+00:00:03.038 --> 00:00:05.464
+I'll move the discount into the headline.
+
+3
+00:00:05.472 --> 00:00:07.956
+Let's see if that changes what I remember.
+
+4
+00:00:08.125 --> 00:00:10.920
+Click Compare two ads.
+I'll take both turns.
+
+5
+00:00:10.929 --> 00:00:14.810
+If you're with another judge, choose
+Two people and take one turn each.
+
+6
+00:00:19.958 --> 00:00:22.692
+I remember $30 off. Which order? Honestly,
+
+7
+00:00:22.700 --> 00:00:25.875
+I'd have guessed any of
+them. Let's lock that in.
+
+8
+00:00:31.167 --> 00:00:35.697
+Ah, it's the first order. Same discount.
+This time I caught the condition.
+
+9
+00:00:35.958 --> 00:00:38.762
+One point for the amount,
+one for the condition.
+
+10
+00:00:38.770 --> 00:00:41.193
+B scored higher in this
+walkthrough. I saw both,
+
+11
+00:00:41.202 --> 00:00:44.328
+so I'd want fresh eyes
+before picking a winner.
+
+12
+00:00:44.542 --> 00:00:46.970
+You can try that online. For payments,
+
+13
+00:00:46.979 --> 00:00:49.878
+here's a separate campaign
+we recorded locally.
+
+14
+00:00:49.886 --> 00:00:52.362
+The people and their answers are scripted.
+
+15
+00:00:52.371 --> 00:00:56.538
+The Fiber transfers are real, using
+test funds with no cash value.
+
+16
+00:00:56.750 --> 00:00:58.895
+I'm advertising a strawberry soda.
+
+17
+00:00:58.903 --> 00:01:03.136
+Twenty percent off your first box.
+I want people to choose Shop Now.
+
+18
+00:01:03.333 --> 00:01:06.533
+I'll ask for three responses
+from food and drink shoppers,
+
+19
+00:01:06.542 --> 00:01:07.693
+through a publisher.
+
+20
+00:01:07.875 --> 00:01:12.707
+That's three test CKB. For each answer,
+seventy percent goes to the reader,
+
+21
+00:01:12.715 --> 00:01:15.520
+twenty to the publisher,
+and ten to AdGlance.
+
+22
+00:01:15.667 --> 00:01:19.407
+I launch once. Nobody matches
+yet, so the campaign waits.
+
+23
+00:01:19.667 --> 00:01:21.158
+Where do readers come from?
+
+24
+00:01:21.167 --> 00:01:24.794
+A newsletter can put this signup
+card in front of its own audience.
+
+25
+00:01:24.958 --> 00:01:27.521
+Readers opt in and choose their interests.
+
+26
+00:01:27.529 --> 00:01:30.150
+A match puts the invitation in their inbox.
+
+27
+00:01:30.333 --> 00:01:35.119
+One person declines. Nothing moves.
+Three others take the available spots.
+
+28
+00:01:35.292 --> 00:01:36.878
+Here's the first reader's turn.
+
+29
+00:01:42.042 --> 00:01:43.632
+They remember a strawberry drink,
+
+30
+00:01:43.641 --> 00:01:46.721
+and pick Shop Now. Did you
+notice what they left out?
+
+31
+00:01:46.875 --> 00:01:50.829
+They missed the discount. That's useful
+feedback, so they still get paid.
+
+32
+00:01:51.000 --> 00:01:53.054
+Here's where Nervos Fiber comes in.
+
+33
+00:01:53.062 --> 00:01:57.237
+We reuse funded channels to pay three
+separate invoices for that answer.
+
+34
+00:01:57.375 --> 00:02:02.899
+Follow the first transfer. The sender's
+balance drops by 0.70 test CKB.
+
+35
+00:02:02.907 --> 00:02:06.513
+The reader's balance goes up
+by exactly the same amount.
+
+36
+00:02:06.750 --> 00:02:10.077
+We check the sender, the paid
+invoice, and both balances.
+
+37
+00:02:10.086 --> 00:02:13.435
+All three shares have to settle
+before I see the answer.
+
+38
+00:02:13.667 --> 00:02:17.940
+Across three readers, that's
+nine payments. 2.10 for readers,
+
+39
+00:02:17.949 --> 00:02:21.333
+0.60 for the publisher,
+and 0.30 for AdGlance.
+
+40
+00:02:21.500 --> 00:02:24.729
+The publisher gets a statement.
+They can't read the answers.
+
+41
+00:02:24.917 --> 00:02:29.233
+Back in my report, everyone picked
+Shop Now. Nobody recalled the offer.
+
+42
+00:02:29.333 --> 00:02:31.861
+So I'd move twenty percent
+off into the headline,
+
+43
+00:02:31.869 --> 00:02:34.354
+then run the new version
+past a different group.
+
+44
+00:02:34.542 --> 00:02:38.051
+You can check all nine receipts
+on the site. Switch readers,
+
+45
+00:02:38.059 --> 00:02:40.984
+compare the balances,
+or download the record.
+
+46
+00:02:40.992 --> 00:02:43.146
+The public page can't send funds.
+
+47
+00:02:43.375 --> 00:02:46.092
+Try both ads yourself.
+What do you remember?
