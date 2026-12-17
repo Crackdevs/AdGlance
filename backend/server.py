@@ -346,7 +346,7 @@ class Handler(BaseHTTPRequestHandler):
         except Problem as exc:
             self.cookies = []
             self.reply({"error": str(exc)}, status=exc.status)
-        except (BrokenPipeError, ConnectionResetError, TimeoutError):
+        except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError, TimeoutError):
             return
         except (ValueError, UnicodeError):
             self.reply({"error": "Check the request format."}, status=400)

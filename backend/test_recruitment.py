@@ -9,7 +9,7 @@ import threading
 import time
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 import xml.etree.ElementTree as xml
 from server import Server, Handler
 from fiber import Fiber
@@ -19,6 +19,17 @@ from test_panel import PROFILE, TARGET
 from test_jobs import ANSWER
 
 ORIGIN = "https://pilot.example"
+
+
+class ClientDisconnect(unittest.TestCase):
+    def test_cancelled_request_does_not_send_a_second_response(self):
+        for error in (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+            with self.subTest(error=error):
+                handler = Mock()
+                handler.route.side_effect = error
+                Handler.request_handler(handler)
+                handler.route.assert_called_once_with()
+                handler.reply.assert_not_called()
 
 
 class Recruitment(unittest.TestCase):
